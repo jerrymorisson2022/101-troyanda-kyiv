@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Він замовив 101 троянду і не пошкодував | Троянди Київ — Lepestki</title>
+<meta name="description" content="Реальна історія про те, коли букет з троянд вирішує більше, ніж слова. Троянди Київ з доставкою від Lepestki. Замовити троянди онлайн.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,300&family=Nunito:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FDF9F4;
+    --text: #2A1F1A;
+    --rose-deep: #9B2335;
+    --rose-mid: #C84B60;
+    --rose-pale: #F2D0D6;
+    --warm: #E8D5C0;
+    --gold: #B8882A;
+    --muted: #7A6560;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 300;
+    line-height: 1.85;
+  }
+
+  /* NAV */
+  .nav {
+    background: var(--rose-deep);
+    padding: 16px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .nav-logo {
+    color: #fff;
+    font-family: 'Fraunces', serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a {
+    color: var(--rose-pale);
+    text-decoration: none;
+    font-size: 0.83rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: #fff; }
+
+  /* HERO — full bleed editorial */
+  .hero {
+    background: linear-gradient(to bottom, var(--rose-deep) 0%, #6B0E1E 100%);
+    padding: 110px 48px 90px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-petal {
+    position: absolute;
+    top: -40px; left: -60px;
+    font-size: 22rem;
+    opacity: 0.04;
+    color: #fff;
+    pointer-events: none;
+    transform: rotate(-20deg);
+  }
+  .hero-petal2 {
+    position: absolute;
+    bottom: -40px; right: -40px;
+    font-size: 18rem;
+    opacity: 0.05;
+    color: #fff;
+    pointer-events: none;
+    transform: rotate(15deg);
+  }
+  .hero-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    color: var(--rose-pale);
+    font-size: 0.73rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 7px 20px;
+    border-radius: 40px;
+    margin-bottom: 26px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2.2rem, 5vw, 4.2rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.15;
+    max-width: 760px;
+    margin: 0 auto 24px;
+  }
+  .hero h1 em { font-style: italic; font-weight: 300; color: var(--rose-pale); }
+  .hero-sub { color: rgba(255,255,255,0.55); max-width: 500px; margin: 0 auto; font-size: 1rem; }
+
+  /* STORY */
+  .story {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 30px 60px;
+  }
+
+  .story-pull {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    font-style: italic;
+    color: var(--rose-mid);
+    line-height: 1.4;
+    border-left: 5px solid var(--rose-mid);
+    padding-left: 28px;
+    margin: 40px 0;
+  }
+
+  .story p {
+    color: #3D2A24;
+    font-size: 1.02rem;
+    margin-bottom: 20px;
+  }
+  .story h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--rose-deep);
+    margin: 50px 0 16px;
+    line-height: 1.3;
+  }
+
+  /* MOMENT CARDS */
+  .moments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 16px;
+    margin: 36px 0;
+  }
+  .moment-card {
+    background: var(--rose-pale);
+    border-radius: 14px;
+    padding: 22px 20px;
+    text-align: center;
+  }
+  .moment-card .icon { font-size: 1.8rem; margin-bottom: 10px; }
+  .moment-card p { font-size: 0.88rem; color: var(--rose-deep); font-weight: 400; line-height: 1.5; }
+
+  /* UTP LIST */
+  .utp-section {
+    background: var(--text);
+    color: #fff;
+    padding: 60px 48px;
+    margin: 0;
+  }
+  .utp-section-inner { max-width: 720px; margin: 0 auto; }
+  .utp-section h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    color: var(--rose-pale);
+    margin-bottom: 30px;
+    font-style: italic;
+  }
+  .utp-row {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    align-items: flex-start;
+  }
+  .utp-row:last-child { border-bottom: none; }
+  .utp-check { color: var(--gold); font-size: 1.1rem; flex-shrink: 0; padding-top: 2px; }
+  .utp-row-body { font-size: 0.96rem; color: rgba(255,255,255,0.75); }
+  .utp-row-title { color: #fff; font-weight: 500; margin-bottom: 3px; font-size: 1rem; }
+
+  /* CTA */
+  .cta-wrap {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 80px 30px;
+  }
+  .cta-wrap h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 2.2rem;
+    color: var(--rose-deep);
+    margin-bottom: 12px;
+  }
+  .cta-wrap p { color: var(--muted); margin-bottom: 30px; font-size: 0.98rem; }
+  .btn {
+    display: inline-block;
+    padding: 15px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin: 6px;
+    transition: all 0.2s;
+    font-weight: 500;
+  }
+  .btn-rose {
+    background: var(--rose-deep);
+    color: #fff;
+  }
+  .btn-rose:hover { background: var(--rose-mid); transform: translateY(-2px); }
+  .btn-outline {
+    border: 2px solid var(--rose-pale);
+    color: var(--rose-deep);
+    background: transparent;
+  }
+  .btn-outline:hover { border-color: var(--rose-mid); }
+
+  footer {
+    background: var(--warm);
+    text-align: center;
+    padding: 24px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--rose-deep); text-decoration: none; font-weight: 500; }
+
+  @media(max-width:600px){
+    .nav { padding: 14px 20px; }
+    .hero { padding: 70px 24px 60px; }
+    .story { padding: 50px 20px 40px; }
+    .utp-section { padding: 50px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="https://lepestki.ua/ua/" class="nav-logo">Lepestki</a>
+  <div class="nav-links">
+    <a href="https://lepestki.ua/ua/">Головна</a>
+    <a href="https://lepestki.ua/ua/buketi_z_troyand/c-359_365.html">Троянди</a>
+    <a href="https://lepestki.ua/ua/dostavka.html">Доставка</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <span class="hero-petal">🌹</span>
+  <span class="hero-petal2">🌸</span>
+  <span class="hero-tag">Реальна історія від флористів Lepestki</span>
+  <h1>Він замовив 101 троянду — і <em>не пошкодував</em></h1>
+  <p class="hero-sub">Про те, коли квіти вирішують більше, ніж слова</p>
+</div>
+
+<div class="story">
+
+  <p>Олексій телефонував двічі. Перший раз — три роки тому, коли замовляв 11 троянд на день народження Насті.</p>
+  <p>Другий раз — коли хотів просити її вийти заміж.</p>
+  <p>«Скільки замовляти?» — запитав він.</p>
+  <p>«Скільки вона для вас важить?» — відповіли ми.</p>
+
+  <div class="story-pull">Він замовив 101 червону троянду. З доставкою додому, вранці, поки вона ще спала.</div>
+
+  <h2>Що сталось далі — він розповів нам пізніше</h2>
+  <p>Настя відкрила двері в піжамі. Кур'єр стояв із величезним букетом — майже її зріст. Вона думала, помилилися адресою.</p>
+  <p>Потім побачила картку.</p>
+  <p>Потім передзвонила Олексію і сказала «так» — ще до того, як він встиг поставити питання.</p>
+
+  <h2>Чому троянди працюють там, де слова — ні?</h2>
+  <p>Букет з троянд — це не просто квіти. Це рішення. Людина не їде в магазин навмання. Вона думає, планує, обирає колір, кількість, спосіб доставки троянд по Києву.</p>
+  <p>Отримувач це відчуває. Завжди.</p>
+
+  <h2>Три ситуації, коли троянди Київ — найкраща відповідь</h2>
+  <div class="moments">
+    <div class="moment-card">
+      <div class="icon">🌅</div>
+      <p>51 червона троянда вранці без приводу — просто тому що</p>
+    </div>
+    <div class="moment-card">
+      <div class="icon">💼</div>
+      <p>Троянди в коробці на роботу — щоб усі бачили та питали</p>
+    </div>
+    <div class="moment-card">
+      <div class="icon">💍</div>
+      <p>101 троянда з доставкою — серйозна заява, яку не забудуть</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="utp-section">
+  <div class="utp-section-inner">
+    <h2>Що робить букет справді незабутнім</h2>
+
+    <div class="utp-row">
+      <span class="utp-check">✦</span>
+      <div class="utp-row-body">
+        <div class="utp-row-title">Фірмова упаковка</div>
+        Красива навіть до того, як букет розгорнули. Кур'єр привозить — і вже є wow-ефект.
+      </div>
+    </div>
+
+    <div class="utp-row">
+      <span class="utp-check">✦</span>
+      <div class="utp-row-body">
+        <div class="utp-row-title">Картка з вашим текстом</div>
+        Передаємо слово в слово. Тепло, акуратно, у красивій картці.
+      </div>
+    </div>
+
+    <div class="utp-row">
+      <span class="utp-check">✦</span>
+      <div class="utp-row-body">
+        <div class="utp-row-title">Нідерландські троянди — 10–14 днів у вазі</div>
+        Виглядають так само красиво на 7-й день, як і в перший.
+      </div>
+    </div>
+
+    <div class="utp-row">
+      <span class="utp-check">✦</span>
+      <div class="utp-row-body">
+        <div class="utp-row-title">Точний час доставки</div>
+        Кур'єр приїде тоді, коли потрібно вам, а не «десь у другій половині дня». Доставка роз Київ — по всьому місту.
+      </div>
+    </div>
+
+    <div class="utp-row">
+      <span class="utp-check">✦</span>
+      <div class="utp-row-body">
+        <div class="utp-row-title">Анонімна доставка</div>
+        Якщо хочете зберегти інтригу — без підпису відправника. Хай вгадує.
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="cta-wrap">
+  <h2>Замовити троянди в Київ</h2>
+  <p>Lepestki доставляє троянди Київ щодня — від одного стебла до 101 і більше. Свіжі, красиві, вчасно.</p>
+  <a href="https://lepestki.ua/ua/buketi_z_troyand/c-359_365.html" class="btn btn-rose">Каталог букетів з троянд</a>
+  <a href="https://lepestki.ua/ua/" class="btn btn-outline">Lepestki — головна</a>
+</div>
+
+<footer>
+  Флористична крамниця <a href="https://lepestki.ua/ua/">Lepestki.ua</a> — доставка троянд Київ, нідерландські троянди 🌹 |
+  <a href="https://lepestki.ua/ua/buketi_z_troyand/c-359_365.html">Замовити троянди онлайн</a>
+</footer>
+
+</body>
+</html>
